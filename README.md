@@ -110,3 +110,4 @@ Every 20 seconds:
 The agent runs autonomously every 20 seconds. Open the dashboard
 at http://localhost:3000 to observe all decisions and transactions
 in real time.
+"# titan-agentic-wallet" 
