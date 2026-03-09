@@ -1,0 +1,83 @@
+[
+  {
+    "id": "tx_1772978647348",
+    "type": "SWAP_SIM",
+    "amount": 0.001,
+    "signature": "4fJaKm3pknTuR7LJJABeRZRTGxYKXr2BVVgJ21XvBJwdM55tH9zn61AgLeSA24yD1KwTutjTFz35g3XhgQakRjyR",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:04:07.348Z",
+    "note": "Simulated SOL→USDC swap of 0.001 SOL"
+  },
+  {
+    "id": "tx_1772978586581",
+    "type": "SWAP_SIM",
+    "amount": 0.001,
+    "signature": "414uSnAJuUDqiD9jqPGLf8FqcHo6LFRYK1FZU7RDBrhJaWpgibEZk7bBuX3NcEjCAJFvGnP8GjbhfetQETTkW1er",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:03:06.581Z",
+    "note": "Simulated SOL→USDC swap of 0.001 SOL"
+  },
+  {
+    "id": "tx_1772978527786",
+    "type": "SWAP_SIM",
+    "amount": 0.001,
+    "signature": "KUCP6c8h5iTSQweoC6dtpwpA6K8HqoqcwptSSFvzoFM6tuv1ZpM1eyQmSbV6Nqdzv9FaHmS3c3wa41GyPLSnQDU",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:02:07.786Z",
+    "note": "Simulated SOL→USDC swap of 0.001 SOL"
+  },
+  {
+    "id": "tx_1772978489252",
+    "type": "DEPOSIT_SIM",
+    "amount": 0.001,
+    "signature": "iqNVGW11fCQ2oRYBRuczavqew83gxGjzs7Rt4eddhpCCvgexF1iPXmDbDkK7bPaJM7y7eCVNVjHnxLQgZiSFdEg",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:01:29.252Z",
+    "note": "Simulated deposit of 0.001 SOL into liquidity pool"
+  },
+  {
+    "id": "tx_1772978486397",
+    "type": "SWAP_SIM",
+    "amount": 0.001,
+    "signature": "4EKHJRWhd6SFW2VK7HcqSvfuWXUdAPwqSyf2SXWfZbSWwYTb54JqsN1ua9HFkTa16U6T3TmjvDwQewHPP5CFc9b3",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:01:26.397Z",
+    "note": "Simulated SOL→USDC swap of 0.001 SOL"
+  },
+  {
+    "id": "tx_1772978483751",
+    "type": "SELF_TEST",
+    "amount": 0.001,
+    "signature": "5ZWpxoQzSdg6YbHT53wTbtu12pETx53KrYGR5FYnRPpivPcqySULhNiPdhVRjRyMxgP95ink5N18efFPGsWyumcp",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T14:01:23.751Z",
+    "note": "Self-test transaction of 0.001 SOL — agent autonomy verified"
+  },
+  {
+    "id": "tx_1772977782749",
+    "type": "DEPOSIT_SIM",
+    "amount": 0.001,
+    "signature": "4DwQVEFRXormFeSKqKGnyG7Z4V5Xkfb8HMsuFP5g9um4xi2nbzmYDWMFM5wSTJTq4nuQ1a5WJTkDJqdEpMiVk12v",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T13:49:42.749Z",
+    "note": "Simulated deposit of 0.001 SOL into liquidity pool"
+  },
+  {
+    "id": "tx_1772977780340",
+    "type": "SWAP_SIM",
+    "amount": 0.001,
+    "signature": "5j29RB5VEf7XmaLBcrLWApxkggSg3JNoSRAkEg8zja2r9W4PmEwMm2bxvwG5tJ6QEsRDGG7L7okEkmtJf84LnRWw",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T13:49:40.340Z",
+    "note": "Simulated SOL→USDC swap of 0.001 SOL"
+  },
+  {
+    "id": "tx_1772977776848",
+    "type": "SELF_TEST",
+    "amount": 0.001,
+    "signature": "5C5RB6oWZtgrrrg3qf8cCtewHPgeMWVKWwmfD5LTa69QjWyGxaNDPP3N87fMMSogduCU5ZUrqrMwM1VvSC51C5m6",
+    "status": "SUCCESS",
+    "timestamp": "2026-03-08T13:49:36.849Z",
+    "note": "Self-test transaction of 0.001 SOL — agent autonomy verified"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "cycleCount": 6,
+  "lastDecision": "BUY",
+  "lastBalance": 0.199995,
+  "totalBuys": 2,
+  "totalSells": 0,
+  "totalHolds": 4,
+  "startTime": "2026-03-08T13:44:45.588Z",
+  "log": [
+    "[14:46:35] ✅ BUY executed! TX: 4aVX5KdsJv4JvvMNczY6...",
+    "[14:46:32] ℹ️  Executing BUY — sending 0.001 SOL as simulated trade...",
+    "[14:46:28] ℹ️  Starting cycle #6...",
+    "[14:46:10] ℹ️  Holding position. No transaction this cycle.",
+    "[14:46:08] ℹ️  Starting cycle #5...",
+    "[14:45:51] ℹ️  Holding position. No transaction this cycle.",
+    "[14:45:48] ℹ️  Starting cycle #4...",
+    "[14:45:35] ✅ BUY executed! TX: 2NeLQTM81MbVejddMvFR...",
+    "[14:45:32] ℹ️  Executing BUY — sending 0.001 SOL as simulated trade...",
+    "[14:45:28] ℹ️  Starting cycle #3...",
+    "[14:45:11] ℹ️  Holding position. No transaction this cycle.",
+    "[14:45:08] ℹ️  Starting cycle #2...",
+    "[14:44:48] ℹ️  Holding position. No transaction this cycle.",
+    "[14:44:45] ℹ️  Starting cycle #1..."
+  ]
+}
